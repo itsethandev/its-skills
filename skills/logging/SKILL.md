@@ -20,7 +20,7 @@ For example: "Customer import, after retries: did the run finish, how many rows 
 
 - **One structured completion record per meaningful attempt.** Cover normal and unsuccessful outcomes, including expected rejections. Fold facts from internal steps into the completion record instead of repeating the outcome in helpers and wrappers. Retries within a run contribute facts to that run; a separately scheduled rerun gets its own record. A logging failure must not change the result.
 - **Choose fields for the question.** Identify the operation, state the outcome and elapsed time, and include a correlation identifier if you need to follow a specific attempt across boundaries. Add facts such as counts or reason codes rather than dumping inputs or outputs. Keep credentials and sensitive payloads out of logs, including debug logs.
-- **Give extra records a separate job.** Record the start of a long-running job if operators need to distinguish "never started" from "started but never finished." Keep verbose diagnostic detail opt-in; completion records should be visible at the normal production log level.
+- **Give extra records a separate job.** Record the start of a long-running job if operators need to distinguish "never started" from "started but never finished."
 
 ## Choose severity from the final outcome
 
@@ -29,6 +29,8 @@ Outcome says what happened; severity says whether it warrants attention. Classif
 - **Info — the operation behaved as designed.** Use it for ordinary completions, including expected rejections and partial results. An import that skips invalid rows as designed is `info`, even though it didn't import every row. If a retry restores normal service, record the retry count without raising severity just because an intermediate attempt failed.
 - **Warning — something unexpected degraded the result, but it is still usable.** A catalog refresh that unexpectedly serves an acceptable but stale snapshot is a warning. Record why it fell back.
 - **Error — an unexpected failure prevented the intended result, and no usable fallback was delivered.** A catalog refresh that exhausts its retries and has no acceptable snapshot is an error.
+
+**Debug is for opt-in diagnostic detail, not completion records.** Use it for facts you need during an investigation, such as the delay chosen before each retry. Keep facts needed to explain the final outcome, such as the total retry count, in the completion record at the normal production log level.
 
 ## Verify what reaches the reader
 
