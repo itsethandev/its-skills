@@ -11,17 +11,24 @@ A good log answers a question about a specific attempt without making someone re
 
 A **logging seam** is the boundary that knows the final application outcome of an operation, such as a request, job run, or CLI command. Find it by following the work through retries, fallbacks, and early returns. The seam is where those paths resolve, not necessarily the entry point.
 
-1. **Check existing coverage.** Read the project's logging conventions and inspect application and platform records for the operations in scope. Reuse a record if it already answers the question. If the change creates no new question or coverage gap, leave logging alone. Keep existing conventions unless the user requests a migration.
-2. **Confirm new or changed seams before instrumenting them.** For each candidate, name the operation, where its outcome is known, and the question the record should answer. Reuse established seams without reconfirming them. When also planning test seams, discuss both in the same pass: a test seam exposes behavior to a caller; a logging seam explains an operation to whoever runs the system.
+1. **Check existing coverage.** Read the project's logging conventions and inspect application and platform records for the operations in scope. Reuse a record if it already answers the question.
+2. **Confirm new or changed seams before instrumenting them.** For each candidate, name the operation, where its outcome is known, and the question the record should answer. Reuse established seams without reconfirming them.
 
 For example: "Customer import, after retries: did the run finish, how many rows did it import or reject, and how many times did it retry?" A parser test can check which rows are rejected without adding a log to the parser.
 
 ## Record what happened
 
 - **One structured completion record per meaningful attempt.** Cover normal and unsuccessful outcomes, including expected rejections. Fold facts from internal steps into the completion record instead of repeating the outcome in helpers and wrappers. Retries within a run contribute facts to that run; a separately scheduled rerun gets its own record. A logging failure must not change the result.
-- **Outcome and severity answer different questions.** Outcome describes what the application delivered; severity says whether it warrants attention. An import that skips invalid rows as designed and one that unexpectedly falls back to stale data can both be partial, but only the latter signals degradation.
 - **Choose fields for the question.** Identify the operation, state the outcome and elapsed time, and include a correlation identifier if you need to follow a specific attempt across boundaries. Add facts such as counts or reason codes rather than dumping inputs or outputs. Keep credentials and sensitive payloads out of logs, including debug logs.
 - **Give extra records a separate job.** Record the start of a long-running job if operators need to distinguish "never started" from "started but never finished." Keep verbose diagnostic detail opt-in; completion records should be visible at the normal production log level.
+
+## Choose severity from the final outcome
+
+Outcome says what happened; severity says whether it warrants attention. Classify the application's final result, not whether a helper threw or the framework reported success.
+
+- **Info — the operation behaved as designed.** Use it for ordinary completions, including expected rejections and partial results. An import that skips invalid rows as designed is `info`, even though it didn't import every row. If a retry restores normal service, record the retry count without raising severity just because an intermediate attempt failed.
+- **Warning — something unexpected degraded the result, but it is still usable.** A catalog refresh that unexpectedly serves an acceptable but stale snapshot is a warning. Record why it fell back.
+- **Error — an unexpected failure prevented the intended result, and no usable fallback was delivered.** A catalog refresh that exhausts its retries and has no acceptable snapshot is an error.
 
 ## Verify what reaches the reader
 
