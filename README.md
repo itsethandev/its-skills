@@ -22,6 +22,7 @@ Skills are divided into model invoked skills and manually invoked skills. The mo
 | [diagnosing-bugs](skills/diagnosing-bugs/SKILL.md)           | Diagnose bugs and performance regressions.                                        |
 | [domain-language](skills/domain-language/SKILL.md)           | Build and sharpen a project's domain language and glossary.                       |
 | [frontend-design](skills/frontend-design/SKILL.md)           | Design or reshape frontend pages, components, and interactive prototypes.         |
+| [logging](skills/logging/SKILL.md)                           | Agree on logging seams and verify meaningful operation records.                  |
 | [pr](skills/pr/SKILL.md)                                     | Write a pull request body.                                                        |
 | [prototype](skills/prototype/SKILL.md)                       | Build a throwaway artifact to answer a design question.                           |
 | [repitch](skills/repitch/SKILL.md)                           | Re-explain a message or part of one.                                              |
