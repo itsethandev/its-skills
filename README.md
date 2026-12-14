@@ -25,6 +25,7 @@ Skills are divided into model invoked skills and manually invoked skills. The mo
 | [logging](skills/logging/SKILL.md)                           | Agree on logging seams and verify meaningful operation records.                  |
 | [pr](skills/pr/SKILL.md)                                     | Write a pull request body.                                                        |
 | [prototype](skills/prototype/SKILL.md)                       | Build a throwaway artifact to answer a design question.                           |
+| [razor](skills/razor/SKILL.md)                               | Challenge proposed designs and cut complexity while preserving requirements.      |
 | [repitch](skills/repitch/SKILL.md)                           | Re-explain a message or part of one.                                              |
 | [research](skills/research/SKILL.md)                         | Produce a cited research report from primary sources.                             |
 | [tdd](skills/tdd/SKILL.md)                                   | Build features or fix bugs with test-driven development.                          |
