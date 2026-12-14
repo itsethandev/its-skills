@@ -21,6 +21,7 @@ Skills are divided into model invoked skills and manually invoked skills. The mo
 | [decision-records](skills/decision-records/SKILL.md)         | Record consequential decisions as lightweight ADRs.                               |
 | [diagnosing-bugs](skills/diagnosing-bugs/SKILL.md)           | Diagnose bugs and performance regressions.                                        |
 | [domain-language](skills/domain-language/SKILL.md)           | Build and sharpen a project's domain language and glossary.                       |
+| [fieldwork](skills/fieldwork/SKILL.md)                       | Find supported library patterns in official guides, examples, and source.         |
 | [frontend-design](skills/frontend-design/SKILL.md)           | Design or reshape frontend pages, components, and interactive prototypes.         |
 | [logging](skills/logging/SKILL.md)                           | Agree on logging seams and verify meaningful operation records.                  |
 | [pr](skills/pr/SKILL.md)                                     | Write a pull request body.                                                        |
