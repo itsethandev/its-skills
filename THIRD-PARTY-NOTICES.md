@@ -33,10 +33,8 @@ The review combines full local-file inspection, exact diffs, distinctive passage
 | [`implement`](skills/implement/PROVENANCE.md)                                         | Copied         | Byte-identical implementation skill.                                                                                         |
 | [`implement-spec`](skills/implement-spec/PROVENANCE.md)                               | Adapted        | Matt Pocock's parallel spec implementation with project-owned tracker guidance and safe integration and cleanup.             |
 | [`improve-codebase-architecture`](skills/improve-codebase-architecture/PROVENANCE.md) | Adapted        | Architecture review retargeted to local skills; report guidance copied verbatim.                                             |
-| [`pause-work`](skills/pause-work/PROVENANCE.md)                                       | Adapted        | Matt handoff text combined with Poteto safe-pause guidance.                                                                  |
 | [`pr`](skills/pr/PROVENANCE.md)                                                       | Copied         | Byte-identical to Matt Pocock's upstream PR skill; evidence guidance and credit to Dex Horthy / Humanlayer remain unchanged. |
 | [`prototype`](skills/prototype/PROVENANCE.md)                                         | Adapted        | Shared process generalized for non-code artifacts; engineering rules extracted and capture boundaries clarified.             |
-| [`repitch`](skills/repitch/PROVENANCE.md)                                             | Adapted        | wait-what expanded with scope and conversational-state rules.                                                                |
 | [`research`](skills/research/PROVENANCE.md)                                           | Copied         | Verbatim instruction body; description narrowed to research-report production.                                               |
 | [`retro`](skills/retro/PROVENANCE.md)                                                 | Adapted        | Matt Pocock's retrospective skill with writing guidance references retargeted to the local writing skill.                    |
 | [`to-spec`](skills/to-spec/PROVENANCE.md)                                             | Adapted        | to-spec adapted to configured triage roles.                                                                                  |
@@ -44,7 +42,6 @@ The review combines full local-file inspection, exact diffs, distinctive passage
 | [`to-tickets`](skills/to-tickets/PROVENANCE.md)                                       | Adapted        | to-tickets adapted to configured tracker conventions.                                                                        |
 | [`to-questionnaire`](skills/to-questionnaire/PROVENANCE.md)                           | Adapted        | Matt's questionnaire skill with "Grill the send" changed to "Align on the send".                                             |
 | [`wayfinder`](skills/wayfinder/PROVENANCE.md)                                         | Adapted        | Wayfinding procedure adapted to local skills and tracker conventions.                                                        |
-| [`wizard`](skills/wizard/PROVENANCE.md)                                               | Copied         | Skill and bash template are byte-identical.                                                                                  |
 | [`writing`](skills/writing/PROVENANCE.md)                                             | Adapted        | Matt agent-writing and Poteto technical-writing guidance behind an original audience router.                                 |
 
 ### Retained upstream credit and audit limits
