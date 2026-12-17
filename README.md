@@ -28,10 +28,8 @@ Skills are divided into model invoked skills and manually invoked skills. The mo
 | [project-docs](skills/project-docs/SKILL.md)                 | Organize project guidance for users, contributors, and coding agents.             |
 | [prototype](skills/prototype/SKILL.md)                       | Build a throwaway artifact to answer a design question.                           |
 | [razor](skills/razor/SKILL.md)                               | Challenge proposed designs and cut complexity while preserving requirements.      |
-| [repitch](skills/repitch/SKILL.md)                           | Re-explain a message or part of one.                                              |
 | [research](skills/research/SKILL.md)                         | Produce a cited research report from primary sources.                             |
 | [tdd](skills/tdd/SKILL.md)                                   | Build features or fix bugs with test-driven development.                          |
-| [wizard](skills/wizard/SKILL.md)                             | Generate an interactive Bash wizard for steps only a human can perform.           |
 | [writing](skills/writing/SKILL.md)                           | Write and revise technical prose for humans and coding agents.                    |
 
 ### Manually invoked
@@ -41,7 +39,6 @@ Skills are divided into model invoked skills and manually invoked skills. The mo
 | [implement](skills/implement/SKILL.md)                                         | Implement work from a spec or set of tickets.                                                                      |
 | [implement-spec](skills/implement-spec/SKILL.md)                               | Implement a spec's ticket graph on one integration branch using parallel subagents.                                |
 | [improve-codebase-architecture](skills/improve-codebase-architecture/SKILL.md) | Find module-deepening opportunities, present an HTML report, and align on a choice.                                |
-| [pause-work](skills/pause-work/SKILL.md)                                       | Pause safely and save a resume checkpoint.                                                                         |
 | [retro](skills/retro/SKILL.md)                                                 | Conduct a retrospective on a coding session.                                                                       |
 | [to-tickets](skills/to-tickets/SKILL.md)                                       | Break a plan, spec, or conversation into tracer-bullet implementation tickets with explicit blocking dependencies. |
 | [to-questionnaire](skills/to-questionnaire/SKILL.md)                           | Turn unresolved decisions into a questionnaire for someone with the missing knowledge.                             |
