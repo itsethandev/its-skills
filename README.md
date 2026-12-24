@@ -17,7 +17,6 @@ Skills are divided into model invoked skills and manually invoked skills. The mo
 | [action-authorization](skills/action-authorization/SKILL.md) | Resolve permission for consequential actions and record scoped grants or denials. |
 | [alignment](skills/alignment/SKILL.md)                       | Stress-test a plan, decision, or idea with the user.                              |
 | [code-review](skills/code-review/SKILL.md)                   | Review changes against repository standards and the originating spec in parallel. |
-| [codebase-design](skills/codebase-design/SKILL.md)           | Design deeper modules, clearer interfaces, and testable boundaries.               |
 | [decision-records](skills/decision-records/SKILL.md)         | Record consequential decisions as lightweight ADRs.                               |
 | [diagnosing-bugs](skills/diagnosing-bugs/SKILL.md)           | Diagnose bugs and performance regressions.                                        |
 | [domain-language](skills/domain-language/SKILL.md)           | Build and sharpen a project's domain language and glossary.                       |
@@ -39,7 +38,6 @@ Skills are divided into model invoked skills and manually invoked skills. The mo
 | ------------------------------------------------------------------------------ | ------------------------------------------------------------------------------------------------------------------ |
 | [implement](skills/implement/SKILL.md)                                         | Implement work from a spec or set of tickets.                                                                      |
 | [implement-spec](skills/implement-spec/SKILL.md)                               | Implement a spec's ticket graph on one integration branch using parallel subagents.                                |
-| [improve-codebase-architecture](skills/improve-codebase-architecture/SKILL.md) | Find module-deepening opportunities, present an HTML report, and align on a choice.                                |
 | [retro](skills/retro/SKILL.md)                                                 | Conduct a retrospective on a coding session.                                                                       |
 | [to-tickets](skills/to-tickets/SKILL.md)                                       | Break a plan, spec, or conversation into tracer-bullet implementation tickets with explicit blocking dependencies. |
 | [to-questionnaire](skills/to-questionnaire/SKILL.md)                           | Turn unresolved decisions into a questionnaire for someone with the missing knowledge.                             |
@@ -55,7 +53,7 @@ The repository follows Vercel's skills CLI source layout and can be consumed as 
 Choose any skill or combination by identifier:
 
 ```sh
-npx skills add ItsEthanDev/its-skills --skill writing codebase-design
+npx skills add ItsEthanDev/its-skills --skill writing project-docs
 ```
 
 ### Nix
@@ -85,7 +83,7 @@ The directory contains every skill bundle. To select individual skills, use thei
 ```nix
 settings.skills = [
   "${inputs.its-skills}/skills/writing"
-  "${inputs.its-skills}/skills/codebase-design"
+  "${inputs.its-skills}/skills/project-docs"
 ];
 ```
 
