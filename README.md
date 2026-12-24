@@ -27,6 +27,7 @@ Skills are divided into model invoked skills and manually invoked skills. The mo
 | [pr](skills/pr/SKILL.md)                                     | Write a pull request body.                                                        |
 | [project-docs](skills/project-docs/SKILL.md)                 | Organize project guidance for users, contributors, and coding agents.             |
 | [prototype](skills/prototype/SKILL.md)                       | Build a throwaway artifact to answer a design question.                           |
+| [proving-ground](skills/proving-ground/SKILL.md)             | Test how changes to guidance or project structure affect agent behavior.          |
 | [razor](skills/razor/SKILL.md)                               | Challenge proposed designs and cut complexity while preserving requirements.      |
 | [repitch](skills/repitch/SKILL.md)                           | Re-explain a message or part of one.                                              |
 | [research](skills/research/SKILL.md)                         | Produce a cited research report from primary sources.                             |
