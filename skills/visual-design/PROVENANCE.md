@@ -1,4 +1,4 @@
-# Provenance: frontend-design
+# Provenance: visual-design
 
 **Classification: Inspired.** Original task-centered instructions informed by Anthropic frontend-design.
 
