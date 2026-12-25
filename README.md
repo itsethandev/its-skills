@@ -21,7 +21,6 @@ Skills are divided into model invoked skills and manually invoked skills. The mo
 | [diagnosing-bugs](skills/diagnosing-bugs/SKILL.md)           | Diagnose bugs and performance regressions.                                        |
 | [domain-language](skills/domain-language/SKILL.md)           | Build and sharpen a project's domain language and glossary.                       |
 | [fieldwork](skills/fieldwork/SKILL.md)                       | Find supported library patterns in official guides, examples, and source.         |
-| [frontend-design](skills/frontend-design/SKILL.md)           | Design or reshape frontend pages, components, and interactive prototypes.         |
 | [logging](skills/logging/SKILL.md)                           | Identify, maintain, and verify logging seams as operations change.               |
 | [pr](skills/pr/SKILL.md)                                     | Write a pull request body.                                                        |
 | [project-docs](skills/project-docs/SKILL.md)                 | Organize project guidance for users, contributors, and coding agents.             |
@@ -30,6 +29,7 @@ Skills are divided into model invoked skills and manually invoked skills. The mo
 | [razor](skills/razor/SKILL.md)                               | Challenge proposed designs and cut complexity while preserving requirements.      |
 | [research](skills/research/SKILL.md)                         | Produce a cited research report from primary sources.                             |
 | [tdd](skills/tdd/SKILL.md)                                   | Build features or fix bugs with test-driven development.                          |
+| [visual-design](skills/visual-design/SKILL.md)               | Apply visual design to everyday interface changes, slides, diagrams, and print.   |
 | [writing](skills/writing/SKILL.md)                           | Write and revise technical prose for humans and coding agents.                    |
 
 ### Manually invoked
