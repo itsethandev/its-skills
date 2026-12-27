@@ -23,7 +23,7 @@ Skills are divided into model invoked skills and manually invoked skills. The mo
 | [domain-language](skills/domain-language/SKILL.md)           | Build and sharpen a project's domain language and glossary.                       |
 | [fieldwork](skills/fieldwork/SKILL.md)                       | Find supported library patterns in official guides, examples, and source.         |
 | [frontend-design](skills/frontend-design/SKILL.md)           | Design or reshape frontend pages, components, and interactive prototypes.         |
-| [laws](skills/laws/SKILL.md)                                 | Respect recorded product promises and make changes to them obvious.               |
+| [laws](skills/laws/SKILL.md)                                 | Record product promises as the system grows and make changes to them obvious.     |
 | [logging](skills/logging/SKILL.md)                           | Identify, maintain, and verify logging seams as operations change.                |
 | [pr](skills/pr/SKILL.md)                                     | Write a pull request body.                                                        |
 | [project-docs](skills/project-docs/SKILL.md)                 | Organize project guidance for users, contributors, and coding agents.             |
