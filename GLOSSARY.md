@@ -32,21 +32,6 @@ that define the work toward that outcome.
 A bounded unit of work toward a plan's outcome, with explicit completion criteria.
 A ticket describes and tracks the work; it is distinct from performing that work.
 
-## Wayfinding
-
-**Wayfinding**:
-The process of resolving questions and uncertainties to reach a decision
-or set of decisions.
-
-**Wayfinding map**:
-A plan whose intended outcome is a decision or set of decisions.
-Its decision tickets resolve questions needed to reach that outcome.
-
-**Decision ticket**:
-A ticket whose completion resolves a question needed to advance a wayfinding map,
-or completes prerequisite work that unblocks such a question.
-Its type—alignment, research, prototype, or task—prescribes how it is worked.
-
 ## Engineering
 
 **Spec**:
