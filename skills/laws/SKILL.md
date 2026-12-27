@@ -26,7 +26,7 @@ State the promise in the user's terms, then follow the project's oracle conventi
 ### Match the project's adoption
 
 - **Oracles aren't set up:** Use the project's existing tests. Set up oracles only when the user asks.
-- **Oracles are set up, with few or no laws:** Write laws only for behavior the current request establishes or changes. Leave the rest of the codebase as it is. Backfill laws for existing behavior only when the user asks.
+- **Oracles are set up:** Write laws for behavior the current request establishes or changes. Inventory existing code for new laws only when the user asks.
 
 ## Recognize a law change
 
