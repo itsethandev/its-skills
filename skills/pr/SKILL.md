@@ -12,6 +12,13 @@ metadata:
 Use this template for writing the PR body:
 
 ```markdown
+## Laws
+
+<only when the PR adds, changes, removes, or weakens a law>
+
+- **Changed:** <old law> → <new law>
+  **Why:** <reason>
+
 ## Summary
 
 <diagram, diff-sketch, or tree>
@@ -35,6 +42,14 @@ Use this template for writing the PR body:
 ## Sections
 
 Skip all preambles and keep prose brief. Use the user's domain language from `GLOSSARY.md`.
+
+### Laws
+
+A law is a promise about the product's behavior that an oracle test enforces, such as the `law` in an `oracleProperty` call. Reviewers use this section to decide whether the product should now behave this way.
+
+Check the full diff against the base branch for oracle changes. List each affected law as **Added**, **Changed**, **Removed**, or **Weakened**, quoting its statement. A law is weakened when its statement stays the same but its model, check, histories, or limits enforce less; say what is no longer enforced.
+
+Give the reason for each entry, and name the earlier `authority` when the PR overrides one. Omit the section when no law is affected.
 
 ### Summary
 
