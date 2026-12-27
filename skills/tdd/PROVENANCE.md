@@ -1,10 +1,10 @@
 # Provenance: tdd
 
-**Classification: Copied.** Skill and both test-quality references are byte-identical.
+**Classification: Adapted.** Removed the architecture skill dependency. Both test-quality references remain byte-identical.
 
 ## License scope
 
-`LICENSE` contains Matt Pocock's unmodified MIT notice and applies to the copied instructions and supporting files listed below. Renaming or packaging changes do not remove that notice.
+`LICENSE` contains the collection's MIT notice for local modifications. [Matt Pocock's MIT notice](licenses/Matt-Pocock-MIT.txt) applies to the adapted instructions and copied references listed below.
 
 Retain this file and the applicable license files when distributing this directory. Attribution does not imply endorsement or authorship of unrelated local material.
 
@@ -12,7 +12,7 @@ Retain this file and the applicable license files when distributing this directo
 
 | Local file   | Classification | Pinned source                                                                                                                                                            | Evidence and changes                        |
 | ------------ | -------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------ | ------------------------------------------- |
-| `SKILL.md`   | Copied         | [Matt Pocock: `skills/engineering/tdd/SKILL.md`](https://github.com/mattpocock/skills/blob/49dd158d1076134a641b33efb035946536778336/skills/engineering/tdd/SKILL.md)     | Byte-identical to the pinned upstream file. |
+| `SKILL.md`   | Adapted        | [Matt Pocock: `skills/engineering/tdd/SKILL.md`](https://github.com/mattpocock/skills/blob/49dd158d1076134a641b33efb035946536778336/skills/engineering/tdd/SKILL.md)     | Removed the architecture skill invocation. |
 | `tests.md`   | Copied         | [Matt Pocock: `skills/engineering/tdd/tests.md`](https://github.com/mattpocock/skills/blob/49dd158d1076134a641b33efb035946536778336/skills/engineering/tdd/tests.md)     | Byte-identical to the pinned upstream file. |
 | `mocking.md` | Copied         | [Matt Pocock: `skills/engineering/tdd/mocking.md`](https://github.com/mattpocock/skills/blob/49dd158d1076134a641b33efb035946536778336/skills/engineering/tdd/mocking.md) | Byte-identical to the pinned upstream file. |
 
