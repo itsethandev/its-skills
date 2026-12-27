@@ -28,7 +28,6 @@ Skills are divided into model invoked skills and manually invoked skills. The mo
 | [prototype](skills/prototype/SKILL.md)                       | Build a throwaway artifact to answer a design question.                           |
 | [proving-ground](skills/proving-ground/SKILL.md)             | Test how changes to guidance or project structure affect agent behavior.          |
 | [razor](skills/razor/SKILL.md)                               | Challenge proposed designs and cut complexity while preserving requirements.      |
-| [research](skills/research/SKILL.md)                         | Produce a cited research report from primary sources.                             |
 | [tdd](skills/tdd/SKILL.md)                                   | Build features or fix bugs with test-driven development.                          |
 | [visual-design](skills/visual-design/SKILL.md)               | Apply visual design to everyday interface changes, slides, diagrams, and print.   |
 | [writing](skills/writing/SKILL.md)                           | Write and revise technical prose for humans and coding agents.                    |
@@ -37,13 +36,7 @@ Skills are divided into model invoked skills and manually invoked skills. The mo
 
 | Skill                                                | Purpose                                                                                                            |
 | ---------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------ |
-| [implement](skills/implement/SKILL.md)               | Implement work from a spec or set of tickets.                                                                      |
-| [implement-spec](skills/implement-spec/SKILL.md)     | Implement a spec's ticket graph on one integration branch using parallel subagents.                                |
 | [retro](skills/retro/SKILL.md)                       | Conduct a retrospective on a coding session.                                                                       |
-| [to-tickets](skills/to-tickets/SKILL.md)             | Break a plan, spec, or conversation into tracer-bullet implementation tickets with explicit blocking dependencies. |
-| [to-questionnaire](skills/to-questionnaire/SKILL.md) | Turn unresolved decisions into a questionnaire for someone with the missing knowledge.                             |
-| [to-spec](skills/to-spec/SKILL.md)                   | Synthesize the conversation into a spec and publish it to the issue tracker.                                       |
-| [wayfinder](skills/wayfinder/SKILL.md)               | Map work spanning multiple agent sessions into decision tickets and resolve them in sequence.                      |
 
 ## Installation
 
@@ -103,7 +96,7 @@ settings.skills = [
 ## Agent documentation
 
 - [Agent instructions](AGENTS.md): conditional pointers and commit behavior.
-- [Issue tracker](docs/agents/issue-tracker.md): GitHub operations and wayfinding.
+- [Issue tracker](docs/agents/issue-tracker.md): GitHub issue operations.
 - [Triage labels](docs/agents/triage-labels.md): implementation-role mappings.
 - [Domain guidance](docs/agents/domain.md): active terminology practice and maintenance.
 

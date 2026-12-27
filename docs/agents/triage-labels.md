@@ -10,10 +10,6 @@ Use these GitHub labels for implementation triage.
 | `ready-for-human` | `ready-for-human` | Requires human implementation.            |
 | `wontfix`         | `wontfix`         | Will not be actioned.                     |
 
-Wayfinder maps and decision tickets use only `wayfinder:` labels, not these
-implementation labels. Their lifecycle is defined in
-[Issue tracker](issue-tracker.md#wayfinding-operations).
-
 These are the agreed label names.
 
 ## Maintenance

@@ -72,48 +72,6 @@ list in the parent. Missing CLI flags alone do not justify this fallback.
 Authentication, permission, and transient failures are blockers, not evidence
 that native relationships are unavailable.
 
-## Wayfinding operations
-
-In tracker discussions and work reports, refer to maps and tickets by linked
-titles. Standing documentation follows the documentation rules above.
-
-- **Map:** one issue labelled `wayfinder:map`, containing Destination, Notes,
-  Decisions so far, Not yet specified, and Out of scope.
-- **Children:** decision issues with one type label: `wayfinder:research`,
-  `wayfinder:prototype`, `wayfinder:alignment`, or `wayfinder:task`.
-  Create issues first, then attach them and wire blocking relationships.
-  Maps and children carry only `wayfinder:` labels.
-- **Frontier:** enumerate the map's native children in their returned order.
-  Keep open, unassigned children whose blockers are all closed.
-  Fetch all pages of children and dependencies. Use the fallback parent task
-  list order only when native sub-issues are unavailable. First in map order wins.
-- **Claim:** re-read the selected ticket and skip it if closed or assigned.
-  Assign it to the developer driving the map before starting work.
-  Use `--add-assignee @me` only when the authenticated account is that developer.
-  Re-read after assignment; assignment is not an atomic lock, so stop and
-  coordinate if concurrent claims conflict.
-- **Resolve:** post the answer as a comment, close the ticket, then append a
-  linked-title gist to the map's Decisions so far. Preserve concurrent map
-  changes by re-reading before editing its body.
-
-List native children and blockers using paginated API reads:
-
-```sh
-gh api --paginate \
-  'repos/ItsEthanDev/its-skills/issues/MAP/sub_issues?per_page=100'
-gh api --paginate \
-  'repos/ItsEthanDev/its-skills/issues/CHILD/dependencies/blocked_by?per_page=100'
-```
-
-Claim example:
-
-```sh
-gh issue edit NUMBER --repo ItsEthanDev/its-skills --add-assignee DEVELOPER_LOGIN
-```
-
-Required remote labels are the five implementation labels and the five
-`wayfinder:` labels documented here.
-
 ## Verification limits
 
 See the [quickstart](../quickstart.md#verify-a-change) for local repository
