@@ -21,7 +21,8 @@ Skills are divided into model invoked skills and manually invoked skills. The mo
 | [diagnosing-bugs](skills/diagnosing-bugs/SKILL.md)           | Diagnose bugs and performance regressions.                                        |
 | [domain-language](skills/domain-language/SKILL.md)           | Build and sharpen a project's domain language and glossary.                       |
 | [fieldwork](skills/fieldwork/SKILL.md)                       | Find supported library patterns in official guides, examples, and source.         |
-| [logging](skills/logging/SKILL.md)                           | Identify, maintain, and verify logging seams as operations change.               |
+| [laws](skills/laws/SKILL.md)                                 | Record product promises as the system grows and make changes to them obvious.     |
+| [logging](skills/logging/SKILL.md)                           | Identify, maintain, and verify logging seams as operations change.                |
 | [pr](skills/pr/SKILL.md)                                     | Write a pull request body.                                                        |
 | [project-docs](skills/project-docs/SKILL.md)                 | Organize project guidance for users, contributors, and coding agents.             |
 | [prototype](skills/prototype/SKILL.md)                       | Build a throwaway artifact to answer a design question.                           |
@@ -34,15 +35,15 @@ Skills are divided into model invoked skills and manually invoked skills. The mo
 
 ### Manually invoked
 
-| Skill                                                                          | Purpose                                                                                                            |
-| ------------------------------------------------------------------------------ | ------------------------------------------------------------------------------------------------------------------ |
-| [implement](skills/implement/SKILL.md)                                         | Implement work from a spec or set of tickets.                                                                      |
-| [implement-spec](skills/implement-spec/SKILL.md)                               | Implement a spec's ticket graph on one integration branch using parallel subagents.                                |
-| [retro](skills/retro/SKILL.md)                                                 | Conduct a retrospective on a coding session.                                                                       |
-| [to-tickets](skills/to-tickets/SKILL.md)                                       | Break a plan, spec, or conversation into tracer-bullet implementation tickets with explicit blocking dependencies. |
-| [to-questionnaire](skills/to-questionnaire/SKILL.md)                           | Turn unresolved decisions into a questionnaire for someone with the missing knowledge.                             |
-| [to-spec](skills/to-spec/SKILL.md)                                             | Synthesize the conversation into a spec and publish it to the issue tracker.                                       |
-| [wayfinder](skills/wayfinder/SKILL.md)                                         | Map work spanning multiple agent sessions into decision tickets and resolve them in sequence.                      |
+| Skill                                                | Purpose                                                                                                            |
+| ---------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------ |
+| [implement](skills/implement/SKILL.md)               | Implement work from a spec or set of tickets.                                                                      |
+| [implement-spec](skills/implement-spec/SKILL.md)     | Implement a spec's ticket graph on one integration branch using parallel subagents.                                |
+| [retro](skills/retro/SKILL.md)                       | Conduct a retrospective on a coding session.                                                                       |
+| [to-tickets](skills/to-tickets/SKILL.md)             | Break a plan, spec, or conversation into tracer-bullet implementation tickets with explicit blocking dependencies. |
+| [to-questionnaire](skills/to-questionnaire/SKILL.md) | Turn unresolved decisions into a questionnaire for someone with the missing knowledge.                             |
+| [to-spec](skills/to-spec/SKILL.md)                   | Synthesize the conversation into a spec and publish it to the issue tracker.                                       |
+| [wayfinder](skills/wayfinder/SKILL.md)               | Map work spanning multiple agent sessions into decision tickets and resolve them in sequence.                      |
 
 ## Installation
 
