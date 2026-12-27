@@ -16,6 +16,13 @@ Use this template for writing the PR body:
 
 <diagram, diff-sketch, or tree>
 
+## Laws
+
+<only when the PR adds, changes, removes, or weakens a law>
+
+- **Changed:** <old law> → <new law>
+  **Why:** <reason>
+
 ## Evidence
 
 - **Before:** <screenshot/output/failing test run>
@@ -154,6 +161,14 @@ function expandSkill(command: string): string {
 Place each visual next to the short text it supports. Keep only the calls, files, props, states, and boundaries needed to answer the user's current question or the options to resolve the current discussion point.
 
 You may use one of these, you may use several, it is unlikely you will use all of them. Use your judgement and don't overwhelm the user.
+
+### Laws
+
+A law is a promise about the product's behavior that an oracle test enforces. Reviewers use this section to decide whether the product should now behave this way.
+
+Check the full diff against the base branch for oracle changes. Use the `laws` skill when available to recognize them. List each affected law as **Added**, **Changed**, **Removed**, or **Weakened**, quoting its statement. For a weakened law, say what is no longer enforced.
+
+Give the reason for each entry, and name the earlier `authority` when the PR overrides one. Omit the section when no law is affected.
 
 ### Evidence
 

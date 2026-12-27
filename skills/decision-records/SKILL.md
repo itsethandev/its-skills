@@ -45,3 +45,9 @@ Only offer to create an ADR when all three are true:
 3. **The result of a real trade-off**: there were genuine alternatives and you picked one for specific reasons
 
 If any of the three is missing, skip the ADR. Use the format in [ADR-FORMAT.md](./ADR-FORMAT.md).
+
+### Choose between an ADR and a law
+
+When the project uses oracle tests, record a behavior an oracle can check as a law, so a change that breaks it fails a test. Record a broader choice, such as an architecture trade-off, as an ADR when it meets the criteria above.
+
+One decision can need both: the ADR holds the reasoning, and the law cites it in `authority`. When a decision changes, update both.
