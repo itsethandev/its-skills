@@ -1,6 +1,6 @@
 # Provenance: domain-language
 
-**Classification: Adapted.** Glossary branch extracted from domain-modeling; template copied verbatim.
+**Classification: Adapted.** Glossary branch extracted from domain-modeling; template adapted.
 
 ## License scope
 
@@ -15,6 +15,6 @@ Retain this file and the applicable license files when distributing this directo
 | Local file           | Classification | Pinned source                                                                                                                                                                                                    | Evidence and changes                                                              |
 | -------------------- | -------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------- |
 | `SKILL.md`           | Adapted        | [Matt Pocock: `skills/engineering/domain-modeling/SKILL.md`](https://github.com/mattpocock/skills/blob/49dd158d1076134a641b33efb035946536778336/skills/engineering/domain-modeling/SKILL.md)                     | Extracted glossary branch, renamed domain language, and removed ADR instructions. |
-| `GLOSSARY-FORMAT.md` | Copied         | [Matt Pocock: `skills/engineering/domain-modeling/GLOSSARY-FORMAT.md`](https://github.com/mattpocock/skills/blob/49dd158d1076134a641b33efb035946536778336/skills/engineering/domain-modeling/GLOSSARY-FORMAT.md) | Byte-identical glossary template.                                                 |
+| `GLOSSARY-FORMAT.md` | Adapted        | [Matt Pocock: `skills/engineering/domain-modeling/GLOSSARY-FORMAT.md`](https://github.com/mattpocock/skills/blob/49dd158d1076134a641b33efb035946536778336/skills/engineering/domain-modeling/GLOSSARY-FORMAT.md) | Replaced the separate glossary map with linked glossaries and a worked root file. |
 
 The source revisions pin this comparison, not necessarily the original import. "Original" means no identifiable borrowing from the three audited projects, not proof of independent creation. Local history includes imports from earlier Nix-configuration adaptations whose exact upstream import revisions are not recorded.

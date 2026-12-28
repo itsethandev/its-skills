@@ -24,7 +24,6 @@ Parcel prints the lowest quote first. The sample starts with `Rail: $12.00`.
 ## Documentation
 
 - [Contributing](CONTRIBUTING.md) — change an importer and check the result.
-- [Agent guidance](AGENTS.md) — find required reading for coding tasks.
 ````
 
 ## CONTRIBUTING.md

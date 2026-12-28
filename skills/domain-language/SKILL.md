@@ -17,11 +17,11 @@ Most repos have a single context:
 └── src/
 ```
 
-If a `GLOSSARY-MAP.md` exists at the root, the repo has multiple contexts. The map points to where each one lives:
+If the root `GLOSSARY.md` links to other glossaries, the repo has multiple contexts. Follow the links to the one that covers the topic:
 
 ```
 /
-├── GLOSSARY-MAP.md
+├── GLOSSARY.md                       ← shared terms and links to each context
 └── src/
     ├── ordering/
     │   └── GLOSSARY.md
@@ -29,7 +29,7 @@ If a `GLOSSARY-MAP.md` exists at the root, the repo has multiple contexts. The m
         └── GLOSSARY.md
 ```
 
-Create files lazily: only when you have something to write. If no `GLOSSARY.md` exists, create one when the first term is resolved.
+Create files lazily: only when you have something to write. If no `GLOSSARY.md` exists, create one when the first term is resolved. When you add a nested glossary, link to it from the nearest glossary above it.
 
 ## During the session
 

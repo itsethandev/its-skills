@@ -33,14 +33,22 @@ _Avoid_: Client, buyer, account
 
 **Single context (most repos):** One `GLOSSARY.md` at the repo root.
 
-**Multiple contexts:** A `GLOSSARY-MAP.md` at the repo root lists the contexts, where they live, and how they relate to each other:
+**Multiple contexts:** Each context keeps its own `GLOSSARY.md`. The root `GLOSSARY.md` defines the terms they share, links to each one, and describes how they relate:
 
 ```md
-# Glossary Map
+# Parcel Desk
+
+Terms shared by every context.
+
+## Language
+
+**Account**:
+A business that ships with us.
+_Avoid_: Customer, client
 
 ## Contexts
 
-- [Ordering](./src/ordering/GLOSSARY.md): receives and tracks customer orders
+- [Ordering](./src/ordering/GLOSSARY.md): receives and tracks orders
 - [Billing](./src/billing/GLOSSARY.md): generates invoices and processes payments
 - [Fulfillment](./src/fulfillment/GLOSSARY.md): manages warehouse picking and shipping
 
@@ -51,10 +59,6 @@ _Avoid_: Client, buyer, account
 - **Ordering ↔ Billing**: Shared types for `CustomerId` and `Money`
 ```
 
-The skill infers which structure applies:
+A context's glossary can link to narrower ones the same way. Define a term in the closest glossary that covers every context using it. A context can give a parent's term its own meaning when it says so.
 
-- If `GLOSSARY-MAP.md` exists, read it to find contexts
-- If only a root `GLOSSARY.md` exists, single context
-- If neither exists, create a root `GLOSSARY.md` lazily when the first term is resolved
-
-When multiple contexts exist, infer which one the current topic relates to. If unclear, ask.
+To find the right glossary, start at the root `GLOSSARY.md` and follow its links to the context the topic belongs to. If the context is unclear, ask. If no glossary exists, create a root `GLOSSARY.md` when the first term is resolved.
