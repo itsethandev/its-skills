@@ -18,11 +18,11 @@ Most repos have a single context:
 └── src/
 ```
 
-If a `GLOSSARY-MAP.md` exists at the root, the repo has multiple contexts. The map points to where each one lives:
+If the root `GLOSSARY.md` links to other glossaries, the repo has multiple contexts. Follow the links to see where each one lives:
 
 ```
 /
-├── GLOSSARY-MAP.md
+├── GLOSSARY.md
 ├── docs/
 │   └── adr/                          ← system-wide decisions
 └── src/

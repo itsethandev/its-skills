@@ -27,7 +27,7 @@ The review combines full local-file inspection, exact diffs, distinctive passage
 | [`code-review`](skills/code-review/PROVENANCE.md)           | Adapted        | Near-verbatim code-review with missing-tracker guidance changed.                                                  |
 | [`decision-records`](skills/decision-records/PROVENANCE.md) | Adapted        | ADR branch extracted from domain-modeling; template copied verbatim.                                              |
 | [`diagnosing-bugs`](skills/diagnosing-bugs/PROVENANCE.md)   | Copied         | Diagnosis instructions and HITL script copied verbatim.                                                           |
-| [`domain-language`](skills/domain-language/PROVENANCE.md)   | Adapted        | Glossary branch extracted from domain-modeling; template copied verbatim.                                         |
+| [`domain-language`](skills/domain-language/PROVENANCE.md)   | Adapted        | Glossary branch extracted from domain-modeling; template adapted.                                                 |
 | [`implement`](skills/implement/PROVENANCE.md)               | Copied         | Byte-identical implementation skill.                                                                              |
 | [`implement-spec`](skills/implement-spec/PROVENANCE.md)     | Adapted        | Matt Pocock's parallel spec implementation with project-owned tracker guidance and safe integration and cleanup.  |
 | [`pr`](skills/pr/PROVENANCE.md)                             | Adapted        | Matt Pocock's PR skill with a local section for law changes; credit to Dex Horthy / Humanlayer remains unchanged. |
